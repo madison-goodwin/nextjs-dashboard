@@ -7,4 +7,5 @@ For more information, see the [course curriculum](https://nextjs.org/learn) on t
 ## Database using Docker instead of Vercel
 
 Start Postgres: docker compose up -d
+
 Stop Postgres (before starting your work container): docker compose stop
